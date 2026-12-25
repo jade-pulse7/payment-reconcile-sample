@@ -1,0 +1,84 @@
+{
+ "obligations": {
+  "INV-1001": {
+   "confirmed": 125500000,
+   "exceptions": [],
+   "failed": 0,
+   "pending": 0,
+   "state": "PAID"
+  },
+  "INV-1002": {
+   "confirmed": 0,
+   "exceptions": [],
+   "failed": 0,
+   "pending": 40000000,
+   "state": "PENDING"
+  },
+  "INV-1003": {
+   "confirmed": 60000000,
+   "exceptions": [],
+   "failed": 100000000,
+   "pending": 0,
+   "state": "PARTIAL"
+  },
+  "INV-1004": {
+   "confirmed": 0,
+   "exceptions": [
+    "ASSET_MISMATCH"
+   ],
+   "failed": 0,
+   "pending": 0,
+   "state": "OPEN"
+  },
+  "INV-1005": {
+   "confirmed": 10000000,
+   "exceptions": [],
+   "failed": 0,
+   "pending": 0,
+   "state": "PAID"
+  },
+  "INV-1006": {
+   "confirmed": 55000000,
+   "exceptions": [
+    "BAD_AMOUNT",
+    "OVERPAY"
+   ],
+   "failed": 0,
+   "pending": 0,
+   "state": "PAID"
+  },
+  "INV-1007": {
+   "confirmed": 7250000,
+   "exceptions": [],
+   "failed": 0,
+   "pending": 0,
+   "state": "PAID"
+  },
+  "INV-1008": {
+   "confirmed": 150000000,
+   "exceptions": [],
+   "failed": 40000000,
+   "pending": 50000000,
+   "state": "PARTIAL"
+  }
+ },
+ "seen_events": {
+  "base|0x0101|0|usdc": "INV-1007",
+  "base|0x0201|0|usdc": "INV-1008",
+  "base|0x0202|0|usdc": "INV-1008",
+  "base|0x0203|0|usdc": "INV-1008",
+  "base|0x0301|0|usdc": "INV-9999",
+  "base|0x0302|0|usdc": "",
+  "base|0x0401|0|usdc": "INV-1006",
+  "base|0x0501|0|usdc": "INV-1008",
+  "base|0x0501|1|usdc": "INV-1008",
+  "base|0xaaa1|0|usdc": "INV-1001",
+  "base|0xaaa2|3|usdc": "INV-1001",
+  "base|0xbbb1|0|usdc": "INV-1002",
+  "base|0xccc1|1|usdc": "INV-1003",
+  "base|0xccc2|2|usdc": "INV-1003",
+  "base|0xddd1|0|usdc": "INV-1004",
+  "base|0xeee1|0|usdc": "INV-1005",
+  "base|0xfff1|4|usdc": "INV-1006"
+ }
+}

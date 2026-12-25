@@ -1,0 +1,1 @@
+{"obligations": 8, "states": {"PAID": 4, "PENDING": 1, "PARTIAL": 2, "OPEN": 1}, "duplicates_ignored": 1, "unmatched_events": 2, "audit_chain_valid": true}

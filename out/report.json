@@ -1,0 +1,119 @@
+{
+ "generated_at": "2026-12-25T11:38:41Z",
+ "duplicates_ignored": 18,
+ "obligations": [
+  {
+   "id": "INV-1001",
+   "customer": "Northwind",
+   "asset": "usdc",
+   "due": "125.500000",
+   "confirmed": "125.500000",
+   "pending": "0.000000",
+   "failed": "0.000000",
+   "state": "PAID",
+   "exceptions": [],
+   "payment_count": 0
+  },
+  {
+   "id": "INV-1002",
+   "customer": "Globex",
+   "asset": "usdc",
+   "due": "40.000000",
+   "confirmed": "0.000000",
+   "pending": "40.000000",
+   "failed": "0.000000",
+   "state": "PENDING",
+   "exceptions": [],
+   "payment_count": 0
+  },
+  {
+   "id": "INV-1003",
+   "customer": "Initech",
+   "asset": "usdc",
+   "due": "100.000000",
+   "confirmed": "60.000000",
+   "pending": "0.000000",
+   "failed": "100.000000",
+   "state": "PARTIAL",
+   "exceptions": [],
+   "payment_count": 0
+  },
+  {
+   "id": "INV-1004",
+   "customer": "Umbrella",
+   "asset": "usdt",
+   "due": "20.000000",
+   "confirmed": "0.000000",
+   "pending": "0.000000",
+   "failed": "0.000000",
+   "state": "OPEN",
+   "exceptions": [
+    "ASSET_MISMATCH"
+   ],
+   "payment_count": 0
+  },
+  {
+   "id": "INV-1005",
+   "customer": "Stark",
+   "asset": "usdc",
+   "due": "10.000000",
+   "confirmed": "10.000000",
+   "pending": "0.000000",
+   "failed": "0.000000",
+   "state": "PAID",
+   "exceptions": [],
+   "payment_count": 0
+  },
+  {
+   "id": "INV-1006",
+   "customer": "Wayne",
+   "asset": "usdc",
+   "due": "50.000000",
+   "confirmed": "55.000000",
+   "pending": "0.000000",
+   "failed": "0.000000",
+   "state": "PAID",
+   "exceptions": [
+    "BAD_AMOUNT",
+    "OVERPAY"
+   ],
+   "payment_count": 0
+  },
+  {
+   "id": "INV-1007",
+   "customer": "Oscorp",
+   "asset": "usdc",
+   "due": "7.250000",
+   "confirmed": "7.250000",
+   "pending": "0.000000",
+   "failed": "0.000000",
+   "state": "PAID",
+   "exceptions": [],
+   "payment_count": 0
+  },
+  {
+   "id": "INV-1008",
+   "customer": "Massive",
+   "asset": "usdc",
+   "due": "300.000000",
+   "confirmed": "150.000000",
+   "pending": "50.000000",
+   "failed": "40.000000",
+   "state": "PARTIAL",
+   "exceptions": [],
+   "payment_count": 0
+  }
+ ],
+ "exceptions": {
+  "unmatched_events": [],
+  "asset_mismatches": [],
+  "overpaid": [
+   "INV-1006"
+  ]
+ },
+ "totals": {
+  "due": "652.750000",
+  "confirmed": "407.750000",
+  "pending": "90.000000"
+ }
+}

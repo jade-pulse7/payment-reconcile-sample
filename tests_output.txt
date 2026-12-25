@@ -1,0 +1,25 @@
+test_amount_units_roundtrip (test_reconcile.UnitTests.test_amount_units_roundtrip) ... ok
+test_asset_mismatch_queued_not_counted (test_reconcile.UnitTests.test_asset_mismatch_queued_not_counted) ... ok
+test_audit_chain_valid_and_tamper_detected (test_reconcile.UnitTests.test_audit_chain_valid_and_tamper_detected) ... /opt/data/work/mj_reconcile/tests/test_reconcile.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/opt/data/cache/scratch/tmpitj6crhu/audit.jsonl' mode='r' encoding='UTF-8'>
+  lines = open(p).read().splitlines()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/opt/data/work/mj_reconcile/tests/test_reconcile.py:120: ResourceWarning: unclosed file <_io.TextIOWrapper name='/opt/data/cache/scratch/tmpitj6crhu/audit.jsonl' mode='w' encoding='UTF-8'>
+  open(p, "w").write("\n".join(lines) + "\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_duplicate_event_counted_once (test_reconcile.UnitTests.test_duplicate_event_counted_once) ... ok
+test_event_key_includes_log_index (test_reconcile.UnitTests.test_event_key_includes_log_index) ... ok
+test_failed_does_not_pay_partial_counts (test_reconcile.UnitTests.test_failed_does_not_pay_partial_counts) ... ok
+test_float_and_precision_rejected (test_reconcile.UnitTests.test_float_and_precision_rejected) ... ok
+test_overpay_flagged (test_reconcile.UnitTests.test_overpay_flagged) ... ok
+test_pending_only_is_pending (test_reconcile.UnitTests.test_pending_only_is_pending) ... ok
+test_replay_same_file_never_double_counts (test_reconcile.UnitTests.test_replay_same_file_never_double_counts) ... ok
+test_same_tx_different_log_index_both_count (test_reconcile.UnitTests.test_same_tx_different_log_index_both_count) ... ok
+test_sample_dataset_end_to_end (test_reconcile.UnitTests.test_sample_dataset_end_to_end) ... ok
+test_success_two_partials_is_paid (test_reconcile.UnitTests.test_success_two_partials_is_paid) ... ok
+test_unmatched_event_queued (test_reconcile.UnitTests.test_unmatched_event_queued) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.037s
+
+OK
